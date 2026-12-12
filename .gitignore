@@ -1,0 +1,40 @@
+# Local reports, working materials and temporary runs
+/output/
+/tmp/
+/quick_run/
+/reproduced/
+/materials/
+/research_log.md
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Machine-specific diagnostics (research results remain included)
+/results/runtime.json
+/results/test_results.json
+/results/reevaluation.json
+/results/verification.json
+
+# Local editor settings, credentials and temporary files
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+~$*
+.DS_Store
+Thumbs.db

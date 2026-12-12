@@ -1,0 +1,8 @@
+{
+  "reward": 110.0,
+  "terminated": true,
+  "truncated": false,
+  "seed": 200006,
+  "noise_std": 0.0,
+  "noise_seed": 500006
+}
